@@ -1,0 +1,20 @@
+image: sandbox-api:demo
+replicas: 1
+
+resources:
+  requests:
+    cpu: 50m
+    memory: 64Mi
+  limits:
+    cpu: 200m
+    memory: 128Mi
+
+quota:
+  pods: "4"
+  requests.cpu: "500m"
+  requests.memory: 512Mi
+  limits.cpu: "1"
+  limits.memory: 1Gi
+
+redis:
+  image: redis:7-alpine
